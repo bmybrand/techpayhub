@@ -225,7 +225,7 @@ details p{padding:0 24px 24px;color:var(--slate);max-width:60ch}
 footer{background:var(--ink);color:#fff;padding-block:88px 40px} footer .cols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:48px clamp(24px,4vw,72px)} footer .logo svg{width:230px} footer .who{display:grid;gap:22px;justify-items:start;align-content:start} footer .who p{color:#C9D8DE;max-width:30ch}
 footer h2{font:600 1.25rem/1.3 var(--display);letter-spacing:0;margin-bottom:10px} footer a{text-decoration:none} footer li a{display:inline-block;padding-block:9px;color:#C9D8DE} footer li a:hover{color:var(--teal)}
 footer .legal{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;border-top:1px solid #2A4656;padding-top:28px;margin-top:64px;color:#B9CAD2;font-size:1rem}
-@media (max-width:980px){footer .cols{grid-template-columns:repeat(3,minmax(0,1fr))}footer .who{grid-column:1/-1}} @media (max-width:560px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){footer .cols{grid-template-columns:repeat(3,minmax(0,1fr))}footer .who{grid-column:1/-1}} @media (max-width:560px){footer .cols{grid-template-columns:minmax(0,1fr);gap:36px}}
 /* ---------- motion. Everything rests visible: script only arms what is still below the screen. */
 .fan .b,.fan .m{transform-box:view-box} .fan .b{transform-origin:384px 285px} .fan .m{transform-origin:386px 380px}
 @media (prefers-reduced-motion:no-preference){
